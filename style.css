@@ -1,0 +1,107 @@
+/*
+Theme Name: Twenty Twenty-Four Child
+Template: twentytwentyfour
+*/
+
+body {
+  max-width: 430px;
+  margin: 0 auto;
+  font-family: 'Inter', Arial, sans-serif;
+  background: #fff;
+}
+
+.announcement-bar {
+  background: #111;
+  color: #fff;
+  padding: 12px 5px;
+  font-size: 1rem;
+  text-align: center;
+  font-weight: 500;
+}
+
+.hero-banner {
+  padding: 24px 12px 0 12px;
+  text-align: center;
+}
+
+.hero-banner img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.hero-banner h1 {
+  margin: 18px 0 8px 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.hero-banner p {
+  color: #444;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+.hero-banner a {
+  display: inline-block;
+  background: #111;
+  color: #fff;
+  border-radius: 8px;
+  padding: 11px 32px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.02rem;
+}
+
+.brand-logos {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  padding: 18px 0;
+}
+
+.brand-logos img {
+  max-height: 32px;
+  width: auto;
+  filter: grayscale(60%);
+}
+
+.new-arrivals {
+  padding: 16px 14px 34px 14px;
+}
+
+.arrival-card {
+  background: #fafafa;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding: 14px;
+  text-align: center;
+  box-shadow: 0 1px 8px 2px rgba(0,0,0,0.04);
+}
+
+.arrival-card img {
+  max-height: 120px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.arrival-card h3 {
+  font-size: 1.12rem;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+.arrival-card .btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 20px;
+  background: #111;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.arrival-card .btn:hover {
+  background: #222;
+}
